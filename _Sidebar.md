@@ -5,6 +5,7 @@
   - Commenting
   - Pseudo-Code
 - [**Activity 1**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-1) - The Basics
+  - [(Optional) Micro:Bit](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-1-(Micro:Bit))
 - [**Activity 2**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-2) - Creating variables
 - [**Activity 3**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-3) - Maths with variables
 - [**Activity 4**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-4) - User input
