@@ -13,6 +13,21 @@ _Have the user input two numbers. Add them together and print the result_
 ## Activity 5 - Calculator
 _Create a calculator that takes in two numbers from the user. Add or subtract them depending on user input_
 
+Pseudo-Code to begin the problem:
+```markdown
+USER Selects ADD or SUBTRACT
+
+USER ENTERS TWO NUMBERS
+
+IF USER entered ADD
+    ADD NUMBERS
+
+ELSE IF USER entered SUBTRACT
+    SUBTRACT NUMBERS
+
+PRINT(result)
+```
+
 ## Activity 6 - Dice roll
 _Create a program that can randomly roll a dice with a player-specified amount of sides_
 
