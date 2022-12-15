@@ -1,1 +1,12 @@
-Print your name to the terminal.
+**Time to get started!**
+
+First, we’ll print something to the terminal which will be the main form of interacting with our programs for following activities.
+
+- *Print* or _printing_ means to display information or text in the terminal.
+- In Python, this can be done with the `print()` function.
+- Here's an example of printing _"Hello world!"_ to the terminal:
+```python
+print("Hello world!")
+```
+
+For activity 1, try printing your name to the terminal in [Online-Python](www.online-python.com).
