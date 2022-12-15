@@ -1,4 +1,4 @@
-**Time to get started!**
+### Time to get started!
 
 First, we’ll print something to the terminal which will be the main form of interacting with our programs for following activities.
 
@@ -9,4 +9,4 @@ First, we’ll print something to the terminal which will be the main form of in
 print("Hello world!")
 ```
 
-For activity 1, try printing your name to the terminal in [Online-Python](www.online-python.com).
+**Activity:** Try printing your name to the terminal in [Online-Python](www.online-python.com).
