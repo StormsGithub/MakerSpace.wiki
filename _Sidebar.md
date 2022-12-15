@@ -1,5 +1,9 @@
 ## Python Workshop
-- [Introduction](https://github.com/StormsGithub/MakerSpace/wiki/Python-Workshop)
+- [**Introduction**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Workshop)
+  - Setting up your workspace
+  - About Python
+  - Commenting
+  - Pseudo-Code
 - [**Activity 1**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-1) - The Basics
 - [**Activity 2**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-2) - Creating variables
 - [**Activity 3**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-3) - Maths with variables
