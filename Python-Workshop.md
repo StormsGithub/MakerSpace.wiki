@@ -10,8 +10,8 @@ The way code is written (called the “syntax”) of Python is easy to grasp and
 
 Answers for all activities are available at [GITHUB LINK]
 
-# Before we begin
-**Commenting**
+
+# Commenting
 
 Commenting is when you add text into the code that is ignored by the interpreter or compiler to help anybody reading it understand what is happening.
 - A useful comment is one that can describe what a component does or what its purpose is in the system.
@@ -23,7 +23,7 @@ Commenting is when you add text into the code that is ignored by the interpreter
 Some Code  # This is also a comment. The interpreter stops reading beyond the #
  ```
 
-**Pseudo-Code**
+# Pseudo-Code
 
 Pseudo-code is an important part of breaking down and solving a problem. While it may seem like an extra step here, it can save you countless hours when you’re smashing out a programming assessment!
 - Pseudo-code is a description of the steps needed to develop the program, algorithm, or system at hand, in plain language that is easy for humans to read, essentially building steps at a high level to make writing the code easier!
