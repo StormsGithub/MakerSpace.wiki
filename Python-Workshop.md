@@ -15,13 +15,13 @@ Answers for all activities are available at [GITHUB LINK]
 
 Commenting is when you add text into the code that is ignored by the interpreter or compiler to help anybody reading it understand what is happening.
 - A useful comment is one that can describe what a component does or what its purpose is in the system.
-- For Python, you can start a comment with `#`
-- As you progress through the activities and complexity increases, try commenting your code. e.g:
+- For Python, you can start a comment with `#`, e.g:
  ```Python
 # The interpreter reads from top to bottom and left to right
 # These are comments, so it won't read these lines.
 Some Code  # This is also a comment. The interpreter stops reading beyond the #
  ```
+As you progress through the activities and complexity increases, try commenting your code!
 
 # Pseudo-Code
 
