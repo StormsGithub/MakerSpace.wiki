@@ -6,7 +6,7 @@ A variable is a “block” in computer memory that holds a value. They come in 
 |  Float | Decimal number | 3.14 |
 | String | Text | "Hello!" |
 
-- Variables can be named whatever you like, however Python is case-sensitive, so `Variable1` and `variable1` are not the same!
+- Variables can be named whatever you like, however Python is case-sensitive, so `var1` and `VAR1` are not the same!
 
 **Example:** Creating three variables and assigning them with a value from the data types shown above:
 ```python
