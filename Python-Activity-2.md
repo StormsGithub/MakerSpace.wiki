@@ -7,5 +7,12 @@ A variable is a “block” in computer memory that holds a value. They come in 
 | String | Text | "Hello!" |
 
 - Variables can be named whatever you like, however Python is case-sensitive, so `Variable1` and `variable1` are not the same!
-- 
-_Create a variable of the `String` data type, and print it to the terminal_
+
+**Example:** Creating three variables and assigning them with a value from the data types shown above:
+```python
+myInt = 5            # Integer Type (Whole Number)
+myFloat = 7.5        # Float Type (Decimal/Real Number)
+myString = "Banana"  # String Type (Denoted with " ")
+```
+
+**Activity:** Using the examples above, create a variable of the `String` data type, and print it to the terminal.
