@@ -1,0 +1,1 @@
+_Create a variable of the `String` data type, and print it to the terminal_
