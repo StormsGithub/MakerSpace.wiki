@@ -1,13 +1,13 @@
 ## Python Workshop
 - [Introduction](https://github.com/StormsGithub/MakerSpace/wiki/Python-Workshop)
-- [**Activity 1** - The Basics](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-1)
-- [**Activity 2** - Creating variables](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-2)
-- [**Activity 3** - Maths with variables](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-3)
-- [**Activity 4** - User input](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-4)
-- [**Activity 5** - Calculator](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-5)
-- [**Activity 6** - Dice roll](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-6)
+- [**Activity 1**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-1) - The Basics
+- [**Activity 2**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-2) - Creating variables
+- [**Activity 3**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-3) - Maths with variables
+- [**Activity 4**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-4) - User input
+- [**Activity 5**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-5) - Calculator
+- [**Activity 6**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-6) - Dice roll
   - [Extended](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-6#Extension)
-- [**Activity 7** - Rock Paper Scissors](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-7)
+- [**Activity 7**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-7) - Rock Paper Scissors
   - [Extended](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-7#Extension)
-- [**Activity 8** - Unit converter](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-8)
-- [**Activity 9 (Micro:Bit Only)** - Reaction time game](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-9)
+- [**Activity 8**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-8) - Unit converter
+- [**Activity 9 (Micro:Bit Only)**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-9) - Reaction time game
