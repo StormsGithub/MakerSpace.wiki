@@ -8,9 +8,9 @@ We can also add a string (remember the double quotes!) inside the parenthesis to
   ```
   ```markdown
   OUTPUT:
-  > What is your name?
-  Thomas
+  What is your name?
   > Thomas
+  Thomas
   ```
 
 **Activity:** Have the user input two numbers. Add them together and print the result
@@ -29,4 +29,13 @@ OUTPUT:
 <class> 'str'>
 <class> 'str'>
 ```
-Here we see that the input() function returns a string rather than an integer, so doing “x” + “y” joins together  or ‘concatenates’ the strings to form “xy” The solution is to “cast” the input to the correct data type!
+Here we see that the input() function returns a string rather than an integer, so doing `var1 + var2` or `1 + 2` concatenates the Strings to form `var1var2`.
+
+The solution is to `cast` the input to the correct data type.
+```python
+var1 = int(input("Enter first number:"))
+var2 = int(input("Enter second number:"))
+```
+Amend your code with the above example and try it again.
+
+Would this work for decimal inputs too? What adjustments would you have to make?
