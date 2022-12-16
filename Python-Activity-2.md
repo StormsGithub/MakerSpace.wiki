@@ -1,3 +1,4 @@
+### Variables
 A variable is a “block” in computer memory that holds a value. They come in all shapes and sizes, so Python makes it easy by automatically choosing what type of variable (called a “data type”) you need when you first assign it a value. See the table below for an example of a few data types!
 
 | Data Type | Usage | Example |
