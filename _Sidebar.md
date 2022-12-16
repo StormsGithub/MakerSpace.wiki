@@ -9,6 +9,7 @@
 - [**Activity 2**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-2) - Creating variables
   - [(Optional) Micro:Bit](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-2-(Micro:Bit))
 - [**Activity 3**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-3) - Maths with variables
+  - [(Optional) Micro:Bit](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-3-(Micro:Bit))
 - [**Activity 4**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-4) - User input
 - [**Activity 5**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-5) - Calculator
 - [**Activity 6**](https://github.com/StormsGithub/MakerSpace/wiki/Python-Activity-6) - Dice roll
