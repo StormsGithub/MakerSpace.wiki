@@ -6,7 +6,7 @@ We can also add a string (remember the double quotes!) inside the parenthesis to
   name = input("What is your name?")
   print(name)
   ```
-  ```markdown
+  ```
   OUTPUT:
   What is your name?
   > Thomas
