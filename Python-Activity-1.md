@@ -4,7 +4,7 @@ First, we’ll print something to the terminal which will be the main form of in
 
 - *Print* or _printing_ means to display information _(i.e contents of variables)_ or text in the terminal.
 - In Python, this can be done with the `print()` function.
-- Here's an example of printing _"Hello world!"_ to the terminal:
+- Here's an example of printing the String _"Hello world!"_ to the terminal:
 ```python
 print("Hello world!")
 ```
