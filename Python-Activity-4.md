@@ -29,7 +29,7 @@ OUTPUT:
 <class> 'str'>
 <class> 'str'>
 ```
-Here we see that the input() function returns a string rather than an integer, so doing `var1 + var2` or `1 + 2` concatenates the Strings to form `var1var2` or `12`.
+Here we see that the input() function returns a string rather than an integer, so doing `var1 + var2` `(1 + 2)` concatenates the Strings to form `var1var2` (`12`).
 
 The solution is to `cast` the input to the correct data type.
 ```python
